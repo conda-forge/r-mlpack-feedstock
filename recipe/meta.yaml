@@ -3,7 +3,7 @@
 
 package:
   name: r-mlpack
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 88f0864e9593d27b034cfea4a687cf31a83e67c5ea5ae4538a7158767ec397b6
 
 build:
-  number: 0
+  number: 1
   skip: true  # [r_base == "4.2" or win]
   rpaths:
     - lib/R/lib/
